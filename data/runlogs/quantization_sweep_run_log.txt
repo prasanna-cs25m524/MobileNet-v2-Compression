@@ -1,0 +1,923 @@
+wandb: [wandb.login()] Using explicit session credentials for https://api.wandb.ai.
+wandb: Appending key for api.wandb.ai to your netrc file: /root/.netrc
+wandb: Currently logged in as: cs25m524 (cs25m524-indian-institute-of-technology-madras) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+Starting Quantization Sweep: 12 configurations on project 'CS6886W-MobileNetV2-Final-Final'
+
+--- Run [1/12]: W8A8_PerChannel ---
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064726-syobs2hw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W8A8_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/syobs2hw
+============================================================
+Quantization Eval: Weights=8-bit, Activations=8-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 94.94% (Drop: +0.06%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=8-bit, Activations=8-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 2.117 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 2.312 MB
+Weight Compression Ratio : 3.77x
+Total Compression Ratio  : 3.69x
+Activation Comp. Ratio   : 4.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 6138.26 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log (0.0s)
+wandb: ⣯ uploading output.log (0.0s)
+wandb: ⣟ uploading output.log (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 0.06
+wandb:               activation_bits 8
+wandb:  activation_compression_ratio 4
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 2.31232
+wandb:                   per_channel 1
+wandb:                quant_test_acc 94.94
+wandb: total_model_compression_ratio 3.68991
+wandb:                   weight_bits 8
+wandb:      weight_compression_ratio 3.76828
+wandb: 
+wandb: 🚀 View run quant_W8A8_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/syobs2hw
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064726-syobs2hw/logs
+
+--- Run [2/12]: W8A6_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064745-fzg51y14
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W8A6_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/fzg51y14
+============================================================
+Quantization Eval: Weights=8-bit, Activations=6-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 94.48% (Drop: +0.52%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=8-bit, Activations=6-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 2.117 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 2.312 MB
+Weight Compression Ratio : 3.77x
+Total Compression Ratio  : 3.69x
+Activation Comp. Ratio   : 5.33x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 4603.69 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣷ uploading wandb-summary.json 401B/401B (0.1s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣯ uploading wandb-summary.json 401B/401B (0.1s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣟ uploading wandb-summary.json 401B/401B (0.1s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 0.52
+wandb:               activation_bits 6
+wandb:  activation_compression_ratio 5.33333
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 2.31232
+wandb:                   per_channel 1
+wandb:                quant_test_acc 94.48
+wandb: total_model_compression_ratio 3.68991
+wandb:                   weight_bits 8
+wandb:      weight_compression_ratio 3.76828
+wandb: 
+wandb: 🚀 View run quant_W8A6_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/fzg51y14
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064745-fzg51y14/logs
+
+--- Run [3/12]: W8A4_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: ⣾ Waiting for wandb.init()...
+wandb: ⣷ setting up run 5b3ikgv4 (0.4s)
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064802-5b3ikgv4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W8A4_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/5b3ikgv4
+============================================================
+Quantization Eval: Weights=8-bit, Activations=4-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 78.66% (Drop: +16.34%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=8-bit, Activations=4-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 2.117 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 2.312 MB
+Weight Compression Ratio : 3.77x
+Total Compression Ratio  : 3.69x
+Activation Comp. Ratio   : 8.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 3069.13 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣷ uploading wandb-summary.json 386B/386B (0.1s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣯ uploading wandb-summary.json 386B/386B (0.1s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣟ uploading wandb-summary.json 386B/386B (0.1s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 16.34
+wandb:               activation_bits 4
+wandb:  activation_compression_ratio 8
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 2.31232
+wandb:                   per_channel 1
+wandb:                quant_test_acc 78.66
+wandb: total_model_compression_ratio 3.68991
+wandb:                   weight_bits 8
+wandb:      weight_compression_ratio 3.76828
+wandb: 
+wandb: 🚀 View run quant_W8A4_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/5b3ikgv4
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064802-5b3ikgv4/logs
+
+--- Run [4/12]: W8A8_PerTensor ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: ⣾ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064819-b88zfq79
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W8A8_PerTensor
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/b88zfq79
+============================================================
+Quantization Eval: Weights=8-bit, Activations=8-bit
+Device: cuda | Per-Channel: False
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 95.01% (Drop: -0.01%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=8-bit, Activations=8-bit
+Per-Channel Scaling: False
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 2.117 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 0.68 KB
+------------------------------------------------------------
+In-Memory Model Size     : 2.183 MB
+Weight Compression Ratio : 4.00x
+Total Compression Ratio  : 3.91x
+Activation Comp. Ratio   : 4.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 6138.26 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading history steps 0-0, summary, console lines 7-25 (0.0s)
+wandb: ⣯ uploading history steps 0-0, summary, console lines 7-25 (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop -0.01
+wandb:               activation_bits 8
+wandb:  activation_compression_ratio 4
+wandb:          metadata_overhead_kb 0.68359
+wandb:                 model_size_mb 2.18256
+wandb:                   per_channel 0
+wandb:                quant_test_acc 95.01
+wandb: total_model_compression_ratio 3.90929
+wandb:                   weight_bits 8
+wandb:      weight_compression_ratio 3.99924
+wandb: 
+wandb: 🚀 View run quant_W8A8_PerTensor at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/b88zfq79
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064819-b88zfq79/logs
+
+--- Run [5/12]: W6A8_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064836-nzit7pc2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W6A8_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/nzit7pc2
+============================================================
+Quantization Eval: Weights=6-bit, Activations=8-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 94.83% (Drop: +0.17%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=6-bit, Activations=8-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.588 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.783 MB
+Weight Compression Ratio : 4.93x
+Total Compression Ratio  : 4.79x
+Activation Comp. Ratio   : 4.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 6138.26 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading history steps 0-0, summary, console lines 7-25 (0.0s)
+wandb: ⣯ uploading history steps 0-0, summary, console lines 7-25 (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 0.17
+wandb:               activation_bits 8
+wandb:  activation_compression_ratio 4
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.78313
+wandb:                   per_channel 1
+wandb:                quant_test_acc 94.83
+wandb: total_model_compression_ratio 4.785
+wandb:                   weight_bits 6
+wandb:      weight_compression_ratio 4.92919
+wandb: 
+wandb: 🚀 View run quant_W6A8_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/nzit7pc2
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064836-nzit7pc2/logs
+
+--- Run [6/12]: W6A6_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: ⣾ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064855-xy9ps56c
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W6A6_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/xy9ps56c
+============================================================
+Quantization Eval: Weights=6-bit, Activations=6-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 94.30% (Drop: +0.70%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=6-bit, Activations=6-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.588 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.783 MB
+Weight Compression Ratio : 4.93x
+Total Compression Ratio  : 4.79x
+Activation Comp. Ratio   : 5.33x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 4603.69 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣷ uploading wandb-summary.json 400B/400B (0.0s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣯ uploading wandb-summary.json 400B/400B (0.0s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣟ uploading wandb-summary.json 400B/400B (0.0s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 0.7
+wandb:               activation_bits 6
+wandb:  activation_compression_ratio 5.33333
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.78313
+wandb:                   per_channel 1
+wandb:                quant_test_acc 94.3
+wandb: total_model_compression_ratio 4.785
+wandb:                   weight_bits 6
+wandb:      weight_compression_ratio 4.92919
+wandb: 
+wandb: 🚀 View run quant_W6A6_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/xy9ps56c
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064855-xy9ps56c/logs
+
+--- Run [7/12]: W6A4_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064913-tusob98i
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W6A4_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/tusob98i
+============================================================
+Quantization Eval: Weights=6-bit, Activations=4-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 80.75% (Drop: +14.25%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=6-bit, Activations=4-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.588 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.783 MB
+Weight Compression Ratio : 4.93x
+Total Compression Ratio  : 4.79x
+Activation Comp. Ratio   : 8.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 3069.13 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣷ uploading wandb-summary.json 372B/372B (0.1s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣯ uploading wandb-summary.json 372B/372B (0.1s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣟ uploading wandb-summary.json 372B/372B (0.1s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⡿ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⡿ uploading wandb-summary.json 372B/372B (0.1s)
+wandb: ⡿ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 14.25
+wandb:               activation_bits 4
+wandb:  activation_compression_ratio 8
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.78313
+wandb:                   per_channel 1
+wandb:                quant_test_acc 80.75
+wandb: total_model_compression_ratio 4.785
+wandb:                   weight_bits 6
+wandb:      weight_compression_ratio 4.92919
+wandb: 
+wandb: 🚀 View run quant_W6A4_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/tusob98i
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064913-tusob98i/logs
+
+--- Run [8/12]: W6A6_PerTensor ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064931-xzhv0am0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W6A6_PerTensor
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/xzhv0am0
+============================================================
+Quantization Eval: Weights=6-bit, Activations=6-bit
+Device: cuda | Per-Channel: False
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 94.21% (Drop: +0.79%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=6-bit, Activations=6-bit
+Per-Channel Scaling: False
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.588 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 0.68 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.653 MB
+Weight Compression Ratio : 5.33x
+Total Compression Ratio  : 5.16x
+Activation Comp. Ratio   : 5.33x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 4603.69 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣷ uploading wandb-summary.json 402B/402B (0.1s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣯ uploading wandb-summary.json 402B/402B (0.1s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣟ uploading wandb-summary.json 402B/402B (0.1s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 0.79
+wandb:               activation_bits 6
+wandb:  activation_compression_ratio 5.33333
+wandb:          metadata_overhead_kb 0.68359
+wandb:                 model_size_mb 1.65336
+wandb:                   per_channel 0
+wandb:                quant_test_acc 94.21
+wandb: total_model_compression_ratio 5.16055
+wandb:                   weight_bits 6
+wandb:      weight_compression_ratio 5.33199
+wandb: 
+wandb: 🚀 View run quant_W6A6_PerTensor at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/xzhv0am0
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064931-xzhv0am0/logs
+
+--- Run [9/12]: W4A8_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_064948-qf06q1t1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W4A8_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/qf06q1t1
+============================================================
+Quantization Eval: Weights=4-bit, Activations=8-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 93.44% (Drop: +1.56%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=4-bit, Activations=8-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.058 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.254 MB
+Weight Compression Ratio : 7.12x
+Total Compression Ratio  : 6.80x
+Activation Comp. Ratio   : 4.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 6138.26 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣷ uploading wandb-summary.json 387B/387B (0.0s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣯ uploading wandb-summary.json 387B/387B (0.0s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: ⣟ uploading output.log 1.1KB/1.1KB (0.0s)
+wandb: ⣟ uploading wandb-summary.json 387B/387B (0.0s)
+wandb: ⣟ uploading config.yaml 2.3KB/2.3KB (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 1.56
+wandb:               activation_bits 8
+wandb:  activation_compression_ratio 4
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.25393
+wandb:                   per_channel 1
+wandb:                quant_test_acc 93.44
+wandb: total_model_compression_ratio 6.80442
+wandb:                   weight_bits 4
+wandb:      weight_compression_ratio 7.12388
+wandb: 
+wandb: 🚀 View run quant_W4A8_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/qf06q1t1
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_064948-qf06q1t1/logs
+
+--- Run [10/12]: W4A6_PerChannel ---
+wandb: W&B API key is configured. Use `wandb login --relogin` to force relogin
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_065004-8c89fl1y
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W4A6_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/8c89fl1y
+============================================================
+Quantization Eval: Weights=4-bit, Activations=6-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 92.72% (Drop: +2.28%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=4-bit, Activations=6-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.058 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.254 MB
+Weight Compression Ratio : 7.12x
+Total Compression Ratio  : 6.80x
+Activation Comp. Ratio   : 5.33x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 4603.69 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading history steps 0-0, summary, console lines 1-25 (0.0s)
+wandb: ⣯ uploading history steps 0-0, summary, console lines 1-25 (0.0s)
+wandb: ⣟ uploading history steps 0-0, summary, console lines 1-25 (0.0s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 2.28
+wandb:               activation_bits 6
+wandb:  activation_compression_ratio 5.33333
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.25393
+wandb:                   per_channel 1
+wandb:                quant_test_acc 92.72
+wandb: total_model_compression_ratio 6.80442
+wandb:                   weight_bits 4
+wandb:      weight_compression_ratio 7.12388
+wandb: 
+wandb: 🚀 View run quant_W4A6_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/8c89fl1y
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_065004-8c89fl1y/logs
+
+--- Run [11/12]: W4A4_PerChannel ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_065021-kksoyojy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W4A4_PerChannel
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/kksoyojy
+============================================================
+Quantization Eval: Weights=4-bit, Activations=4-bit
+Device: cuda | Per-Channel: True
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 70.84% (Drop: +24.16%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=4-bit, Activations=4-bit
+Per-Channel Scaling: True
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.058 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 133.56 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.254 MB
+Weight Compression Ratio : 7.12x
+Total Compression Ratio  : 6.80x
+Activation Comp. Ratio   : 8.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 3069.13 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣷ uploading wandb-summary.json 387B/387B (0.1s)
+wandb: ⣷ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: ⣯ uploading output.log 1.1KB/1.1KB (0.1s)
+wandb: ⣯ uploading wandb-summary.json 387B/387B (0.1s)
+wandb: ⣯ uploading config.yaml 2.3KB/2.3KB (0.1s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 24.16
+wandb:               activation_bits 4
+wandb:  activation_compression_ratio 8
+wandb:          metadata_overhead_kb 133.5625
+wandb:                 model_size_mb 1.25393
+wandb:                   per_channel 1
+wandb:                quant_test_acc 70.84
+wandb: total_model_compression_ratio 6.80442
+wandb:                   weight_bits 4
+wandb:      weight_compression_ratio 7.12388
+wandb: 
+wandb: 🚀 View run quant_W4A4_PerChannel at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/kksoyojy
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_065021-kksoyojy/logs
+
+--- Run [12/12]: W4A4_PerTensor ---
+wandb: ⢿ Waiting for wandb.init()...
+wandb: ⣻ Waiting for wandb.init()...
+wandb: ⣽ Waiting for wandb.init()...
+wandb: ⣾ Waiting for wandb.init()...
+wandb: ⣷ setting up run awmogl63 (0.4s)
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /content/drive/.shortcut-targets-by-id/1x0fEmDD9SCbuWsdTurDI4ZdNUPzelks1/deep_learning/Mobile-net-v2/MobileNet-v2-Compression/wandb/run-20261127_065037-awmogl63
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run quant_W4A4_PerTensor
+wandb: ⭐️ View project at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: 🚀 View run at https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/awmogl63
+============================================================
+Quantization Eval: Weights=4-bit, Activations=4-bit
+Device: cuda | Per-Channel: False
+============================================================
+Loaded checkpoint: ./checkpoints/best_mobilenetv2.pth
+Baseline FP32 Test Acc: 95.00%
+Calibrating activation stats over 20 batches...
+Quantized Test Acc: 67.55% (Drop: +27.45%)
+============================================================
+         Model Compression & Memory Report
+============================================================
+Config: Weights=4-bit, Activations=4-bit
+Per-Channel Scaling: False
+------------------------------------------------------------
+FP32 Model Size          : 8.532 MB
+Quantized Weights Size   : 1.058 MB
+Biases (FP32) Size       : 0.0651 MB
+Metadata Overhead        : 0.68 KB
+------------------------------------------------------------
+In-Memory Model Size     : 1.124 MB
+Weight Compression Ratio : 8.00x
+Total Compression Ratio  : 7.59x
+Activation Comp. Ratio   : 8.00x
+FP32 Activations (1 img) : 24553.04 KB
+Quant Activations (1 img): 3069.13 KB
+============================================================
+wandb: ⢿ updating run metadata (0.0s)
+wandb: ⣻ updating run metadata (0.0s)
+wandb: ⣽ updating run metadata (0.0s)
+wandb: ⣾ updating run metadata (0.0s)
+wandb: ⣷ uploading wandb-summary.json 388B/388B (0.2s)
+wandb: ⣯ uploading wandb-summary.json 388B/388B (0.2s)
+wandb: 
+wandb: Run history:
+wandb:                      acc_drop ▁
+wandb:               activation_bits ▁
+wandb:  activation_compression_ratio ▁
+wandb:          metadata_overhead_kb ▁
+wandb:                 model_size_mb ▁
+wandb:                   per_channel ▁
+wandb:                quant_test_acc ▁
+wandb: total_model_compression_ratio ▁
+wandb:                   weight_bits ▁
+wandb:      weight_compression_ratio ▁
+wandb: 
+wandb: Run summary:
+wandb:                      acc_drop 27.45
+wandb:               activation_bits 4
+wandb:  activation_compression_ratio 8
+wandb:          metadata_overhead_kb 0.68359
+wandb:                 model_size_mb 1.12416
+wandb:                   per_channel 0
+wandb:                quant_test_acc 67.55
+wandb: total_model_compression_ratio 7.58987
+wandb:                   weight_bits 4
+wandb:      weight_compression_ratio 7.99697
+wandb: 
+wandb: 🚀 View run quant_W4A4_PerTensor at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final/runs/awmogl63
+wandb: ⭐️ View project at: https://wandb.ai/cs25m524-indian-institute-of-technology-madras/CS6886W-MobileNetV2-Final-Final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20261127_065037-awmogl63/logs
+
+Sweep Complete! View your Parallel Coordinates chart on W&B.
